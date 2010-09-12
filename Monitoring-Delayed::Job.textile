@@ -1,0 +1,7 @@
+h2. Real-Time Monitoring with "Scout":http://scoutapp.com
+
+Lukas Rieder, Alexander Lang and Eric Lindvall have created a <a href="http://blog.scoutapp.com/articles/2010/02/03/delayed-job-monitoring-plugin">Scout plugin for monitoring Delayed Job</a>. With the plugin, you can graph & get alerts on running jobs, scheduled jobs, failed jobs and more. 
+
+h2. Log Analysis with Request Log Analyzer
+
+"Request Log Analyzer":http://github.com/wvanbergen/request-log-analyzer can parse the Delayed::Job log file and generate a report on job activity. "See the wiki entry":http://wiki.github.com/wvanbergen/request-log-analyzer/delayedjob-log for more information.
