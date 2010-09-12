@@ -1,3 +1,34 @@
-Welcome to the delayed_job wiki!
+h3. FAQ
 
-Hello, tobi, I tried this plugin but I got 2 failing built-in specs. The "delayed_job / lib / delayed / job.rb" line 94 is "(`locked_at` IS NULL OR `locked_at` < #{quote_value(now + max_run_time)})". Should it be "(... < #{quote_value(now - max_run_time)})"?
+<b>Q:</b> Hello, tobi, I tried this plugin but I got 2 failing built-in specs. The "delayed_job / lib / delayed / job.rb" line 94 is "(`locked_at` IS NULL OR `locked_at` < #{quote_value(now + max_run_time)})". Should it be "(... < #{quote_value(now - max_run_time)})"?
+
+<b>A:</b> I got that same error. I think it's a problem with postgres compatibility. I forked and fixed the problem:http://github.com/trevorturk/delayed_job/commit/1eb050a8d1bc437c5f33939539362534ab8a392a, although I'm not sure if it's the right way to do it.
+
+<b>Q:</b> How to a configure the plugin to save failed jobs?
+
+<b>A:</b> Here's how I configured the plugin:
+
+<pre><code>  # config/initializers/delayed_job_config.rb
+
+  Delayed::Job.destroy_failed_jobs = false
+  silence_warnings do
+    Delayed::Job.const_set("MAX_ATTEMPTS", 3)
+    Delayed::Job.const_set("MAX_RUN_TIME", 5.minutes)
+  end
+</code></pre>
+
+<b>Q:</b> I'm getting errors when jobs fail. Isn't there a way to store the error message and move on?
+
+<b>A:</a> My errors are long, so I had to change the last_error column from string to text:
+
+<pre><code>
+class ChangeLastErrorInDelayedJobsToText < ActiveRecord::Migration
+  def self.up
+    change_column :delayed_jobs, :last_error, :text
+  end
+
+  def self.down
+    change_column :delayed_jobs, :last_error, :string
+  end
+end
+</code></pre>
