@@ -106,4 +106,4 @@ end
 
 <b>Q:</b> Does delayed_job work with Rails 3.0?
 
-<b>Q:</b> Does delayed_job work with mongoID and Rails 3?
+<b>Q:</b> What version of delayed_job work with mongoID and Rails 3?
