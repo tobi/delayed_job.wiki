@@ -1,1 +1,3 @@
 Welcome to the delayed_job wiki!
+
+Hello, tobi, I tried this plugin but I got 2 failing built-in specs. The "delayed_job / lib / delayed / job.rb" line 94 is "(`locked_at` IS NULL OR `locked_at` < #{quote_value(now + max_run_time)})". Should it be "(... < #{quote_value(now - max_run_time)})"?
