@@ -101,3 +101,5 @@ end
 <b>Q.</b> I sent a task to delayed job and it doesn't seem to be working. How can I tell if it's still in progress or whether there was an error that stopped it?
 
 <b>Q.</b> How do I log or debug inside code that is running as a delayed job? For example, I've moved some code from a test method into a perform action, but it is no longer working. I'd like to see what is going wrong with a logger.debug.
+
+<b>A:</b> If you create a job class such as "class PersonJob < Struct.new(id)" then PersonJob does not have access to the Rails Logger. You can access the Delayed Job logger with "Delayed::Worker.logger.debug()"
