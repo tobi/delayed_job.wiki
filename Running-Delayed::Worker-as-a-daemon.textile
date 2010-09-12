@@ -1,0 +1,5 @@
+An easy way to take the effort out of managing your background worker process is to write a simple wrapper script using the *daemons* gem. This allows you to do things such as _script/worker (start|stop|run|restart)_ and throws PID management into the mix as well, making it easy to deploy and restart using capistrano.
+
+An example script can be found in the gist below. Simply paste it into a new file in your application's _script_ folder and give it executable permissions.
+
+<script src="http://gist.github.com/54682.js"></script>
