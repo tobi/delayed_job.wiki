@@ -40,3 +40,6 @@ h3. andrewroth
 * based on http://github.com/dsander/delayed_job (recurring jobs)
 * add option to specify how many times to recur
 * pass a read-only informational hash about the job being run
+
+h3. dburkes
+* allow jobs to declare their own MAX_ATTEMPTS value
