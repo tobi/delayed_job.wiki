@@ -86,3 +86,5 @@ end
 <b>Q:</b> Can you provide an example of how to run the workers on a separate machine?  I assume it should be the same rails project just deployed to a different machine, but maybe with a different environment so it connects to a remote server?
 
 <b>Q:</b> Does each worker process run it's own rails instance?  Can you configure how often it polls the database?
+
+<b>Q:</b> Can you show an example of how to save a job's progress, and then resume it part way through (I'm thinking for a newsletter here)?
