@@ -60,3 +60,6 @@ h3. "xspond":http://github.com/xspond/delayed_job
 h3. "ezpub":http://github.com/ezpub/delayed_job
 * Restrict workers to specific job types
 * Per job MAX_ATTEMPTS
+
+h3. "slaskis":http://github.com/slaskis/delayed_job
+* Uses DataMapper instead of ActiveRecord for ORM.
