@@ -83,6 +83,8 @@ end
 
 <b>Q:</b> Is DJ designed to work exclusively with rails?
 
+<b>A:</b> Not necessarily. There is an "example app with Sinatra":http://github.com/bmizerany/sinatra-dj. It is dependent on ActiveRecord, however.
+
 <b>Q:</b> I'm currently using a daemon to run a task every 30 seconds. Is DJ a good replacement for this?
 
 <b>Q:</b> Can you provide an example of how to run the workers on a separate machine?  I assume it should be the same rails project just deployed to a different machine, but maybe with a different environment so it connects to a remote server?
