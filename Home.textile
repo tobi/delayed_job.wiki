@@ -78,3 +78,5 @@ class Array
   end
 end
 </code></pre>
+
+<b>Q:</b> Is DJ designed to work exclusively with rails?
