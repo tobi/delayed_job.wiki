@@ -99,3 +99,5 @@ end
 <b<A:</b> How about creating a job for each recipient of your newsletter. You get to see exactly who has received or not received your newsletter just by looking at the job queue. Also, you can ease the load on your mail server by scheduling the jobs to span a few hours if necessary.
 
 <b>Q.</b> I sent a task to delayed job and it doesn't seem to be working. How can I tell if it's still in progress or whether there was an error that stopped it?
+
+<b>Q.</b> How do I log or debug inside code that is running as a delayed job? For example, I've moved some code from a test method into a perform action, but it is no longer working. I'd like to see what is going wrong with a logger.debug.
