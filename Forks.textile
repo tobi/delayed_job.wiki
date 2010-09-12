@@ -37,6 +37,6 @@ h3. tpinto
  * more rake tasks (run specific job, lock, unlock)
 
 h3. andrewroth
-* based on http://github.com/dsander/delayed_job
-* add an executions_left option to recurring jobs, so that you can specify how many times to recur
-* passes a readonly hash with some info (# recurring times, # of tries, delay between recurs, etc) about the job being run
+* based on http://github.com/dsander/delayed_job (recurring jobs)
+* add option to specify how many times to recur
+* pass a read-only informational hash about the job being run
