@@ -8,9 +8,9 @@ h3. FAQ
 
 <b>Q:</b> How do I set a job to start at a later (or specific time)?
 
-<b>A:</b> Here's an example that would set the job to run 5 minutes from now. The "0" is the default priority level for the job, the "5.minutes_from_now" sets the job to run 5 minutes from the time it's saved in the delayed_jobs table:
+<b>A:</b> Here's an example that would set the job to run 5 minutes from now. The "0" is the default priority level for the job, the "5.minutes.from_now" sets the job to run 5 minutes from the time it's saved in the delayed_jobs table:
 
-<pre><code>Delayed::Job.enqueue(NewsletterJob.new('text', User.find(:all).collect(&:email)), 0, 5.minutes_from_now)</code></pre>
+<pre><code>Delayed::Job.enqueue(NewsletterJob.new('text', User.find(:all).collect(&:email)), 0, 5.minutes.from_now)</code></pre>
 
 <b>Q:</b> Hello, tobi, I tried this plugin but I got 2 failing built-in specs. The "delayed_job / lib / delayed / job.rb" line 94 is "(`locked_at` IS NULL OR `locked_at` < #{quote_value(now + max_run_time)})". Should it be "(... < #{quote_value(now - max_run_time)})"?
 
