@@ -2,7 +2,7 @@ h3. FAQ
 
 <b>Q:</b> Hello, tobi, I tried this plugin but I got 2 failing built-in specs. The "delayed_job / lib / delayed / job.rb" line 94 is "(`locked_at` IS NULL OR `locked_at` < #{quote_value(now + max_run_time)})". Should it be "(... < #{quote_value(now - max_run_time)})"?
 
-<b>A:</b> I got that same error. I think it's a problem with postgres compatibility. I "forked and fixed the problem":http://github.com/trevorturk/delayed_job/commit/1eb050a8d1bc437c5f33939539362534ab8a392a, although I'm not sure if it's the right way to do it.
+<b>A:</b> I got that same error. I think it's a problem with postgres compatibility. I "forked and fixed the problem":http://github.com/trevorturk/delayed_job/commit/1eb0, although I'm not sure if it's the right way to do it.
 
 <b>Q:</b> How to a configure the plugin to save failed jobs?
 
