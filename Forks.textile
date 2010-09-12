@@ -23,3 +23,7 @@ h3. weplay
 h3. technoweenie
 
   * Delayed::Worker model, which tracks each job worker process in the DB
+
+h3. eric
+
+ * allow for workers to be limited to certain kinds of jobs by setting extra conditions via Delayed::Job.extra_next_task_conditions
