@@ -8,7 +8,11 @@ h3. FAQ
 
 <b>Q:</b> How do I set a job to start at a later (or specific time)?
 
-<b>A:</b> Here's an example that would set the job to run 5 minutes from now. The "0" is the default priority level for the job, the "5.minutes.from_now" sets the job to run 5 minutes from the time it's saved in the delayed_jobs table:
+<b>A:</b> One way is using send_at:
+
+<pre><code>BatchImporter.new(Shop.find(1)).send_at(1.hour.from_now, :import_massive_csv, massive_csv)</code></pre>
+
+Here's an example that would set the job to run 5 minutes from now. The "0" is the default priority level for the job, the "5.minutes.from_now" sets the job to run 5 minutes from the time it's saved in the delayed_jobs table:
 
 <pre><code>Delayed::Job.enqueue(NewsletterJob.new('text', User.find(:all).collect(&:email)), 0, 5.minutes.from_now)</code></pre>
 
