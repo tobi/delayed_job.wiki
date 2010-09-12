@@ -96,4 +96,6 @@ end
 
 <b>Q:</b> Can you show an example of how to save a job's progress, so that it can resume from a failure in the middle and not duplicate work (I'm thinking for a newsletter here)?
 
+<b<A:</b> How about creating a job for each recipient of your newsletter. You get to see exactly who has received or not received your newsletter just by looking at the job queue. Also, you can ease the load on your mail server by scheduling the jobs to span a few hours if necessary.
+
 <b>Q.</b> I sent a task to delayed job and it doesn't seem to be working. How can I tell if it's still in progress or whether there was an error that stopped it?
