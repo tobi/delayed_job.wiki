@@ -1,0 +1,1 @@
+If your application deals with a huge number of delayed job adding an index to the delayed_jobs table could make processing much faster. "Check this post":http://www.elevatedcode.com/articles/2009/11/04/speeding-up-delayed-job/ for more details
