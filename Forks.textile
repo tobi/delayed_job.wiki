@@ -27,3 +27,7 @@ h3. technoweenie
 h3. eric
 
  * allow for workers to be limited to certain kinds of jobs by setting extra conditions via Delayed::Job.extra_next_task_conditions
+
+h3. obvio171
+ * Keep successfully finished jobs around, store creation/start/end timestamps
+ * Munin plugins (in /contrib) for graphing queue size and average job run time
