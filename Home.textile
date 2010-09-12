@@ -103,3 +103,7 @@ end
 <b>Q.</b> How do I log or debug inside code that is running as a delayed job? For example, I've moved some code from a test method into a perform action, but it is no longer working. I'd like to see what is going wrong with a logger.debug.
 
 <b>A:</b> If you create a job class such as "class PersonJob < Struct.new(id)" then PersonJob does not have access to the Rails Logger. You can access the Delayed Job logger with "Delayed::Worker.logger.debug()"
+
+<b>Q:</b> Does this work with Rails 3.0?
+
+<b>A:</b> Waiting for answer...
