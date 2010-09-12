@@ -37,6 +37,7 @@ h3. "tpinto":http://github.com/tpinto/delayed_job
  * more rake tasks (run specific job, lock, unlock)
 
 h3. "andrewroth":http://github.com/andrewroth/delayed_job
+* _I want to delete my fork to clean my account up a bit.  I'll wait till April, if you want this fork it_
 * based on "dsander/delayed_job":http://github.com/dsander/delayed_job (recurring jobs)
 * add option to specify how many times to recur
 * pass a read-only informational hash about the job being run
