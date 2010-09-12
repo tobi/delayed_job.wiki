@@ -5,3 +5,5 @@ An easy way to take the effort out of managing your background worker process is
 An example script can be found in the gist below. Simply paste it into a new file in your application's _script_ folder and give it executable permissions.
 
 <script src="http://gist.github.com/54682.js"></script>
+
+Please note that there's a problem with the daemons gem and most likely restarting the process won't work. "Check this":http://github.com/collectiveidea/delayed_job/issues#issue/3 for more details and a workaround.
