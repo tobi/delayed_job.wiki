@@ -1,4 +1,4 @@
-h3. collectiveidea
+h3. "collectiveidea":http://github.com/collectiveidea/delayed_job
 
   * script/delayed_job / Delayed::Command
   * cap tasks
@@ -9,44 +9,50 @@ h3. collectiveidea
   * fix handle_asynchronous to correctly handle punctuated method names
   * send_at method
 
-h3. tricycle
+h3. "tricycle":http://github.com/tricycle/delayed_job
 
   * signal handler chaining
 
-h3. weplay
+h3. "weplay":http://github.com/weplay/delayed_job
 
   * send_after method (basically same as send_at)
   * script/enqueue_job
   * job_errors in separate table (Job.has_many :errors)
   * wrapped updates in transactions
 
-h3. technoweenie
+h3. "technoweenie":http://github.com/technoweenie/delayed_job
 
   * Delayed::Worker model, which tracks each job worker process in the DB
 
-h3. eric
+h3. "eric":http://github.com/eric/delayed_job
 
  * allow for workers to be limited to certain kinds of jobs by setting extra conditions via @Delayed::Job.extra_next_task_conditions@. The main reason for this is to flexibly allow for @server_id@ and other such attributes to be used as needed.
 
-h3. obvio171
+h3. "obvio171":http://github.com/obvio171/delayed_job
  * Keep successfully finished jobs around, store creation/start/end timestamps
  * Munin plugins (in /contrib) for graphing queue size and average job run time
 
-h3. tpinto
+h3. "tpinto":http://github.com/tpinto/delayed_job
  * server_id column - jobs with this attribute specified should be handled only by workers on the specified machine. we use the hostname. (based on previous work from sbfaulkner)
  * more rake tasks (run specific job, lock, unlock)
 
-h3. andrewroth
-* based on http://github.com/dsander/delayed_job (recurring jobs)
+h3. "andrewroth":http://github.com/andrewroth/delayed_job
+* based on "dsander/delayed_job":http://github.com/dsander/delayed_job (recurring jobs)
 * add option to specify how many times to recur
 * pass a read-only informational hash about the job being run
 
-h3. dburkes
+h3. "dburkes":http://github.com/dburkes/delayed_job
 * allow jobs to declare their own MAX_ATTEMPTS value
 
-h3. jsuchal
+h3. "jsuchal":http://github.com/jsuchal/delayed_job
 * optimized fetching of jobs in huge queues. (added indexing)
 * Warning: Priority is reversed, so lower priority jobs will run first.
 
-h3. factorylabs
+h3. "factorylabs":http://github.com/factorylabs/delayed_job
 * changed the daemon configuration from collectiveidea fork to allow use in a sinatra app
+
+h3. "xspond":http://github.com/xspond/delayed_job
+* A couple of changes to maintain rails 2.0 compatibility
+* Setup a demand based spawner (Still somewhat beta but fully functional)
+** Single daemon dispatcher process forks off each job to its own process to run independently
+** User set max number of concurrently running jobs 
