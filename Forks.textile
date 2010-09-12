@@ -43,3 +43,6 @@ h3. andrewroth
 
 h3. dburkes
 * allow jobs to declare their own MAX_ATTEMPTS value
+
+h3. jsuchal
+* optimized fetching of jobs in huge queues. (added indexing)
