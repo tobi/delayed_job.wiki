@@ -26,7 +26,7 @@ h3. technoweenie
 
 h3. eric
 
- * allow for workers to be limited to certain kinds of jobs by setting extra conditions via Delayed::Job.extra_next_task_conditions
+ * allow for workers to be limited to certain kinds of jobs by setting extra conditions via @Delayed::Job.extra_next_task_conditions@. The main reason for this is to flexibly allow for @server_id@ and other such attributes to be used as needed.
 
 h3. obvio171
  * Keep successfully finished jobs around, store creation/start/end timestamps
