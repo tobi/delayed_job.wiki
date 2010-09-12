@@ -55,4 +55,7 @@ h3. "xspond":http://github.com/xspond/delayed_job
 * A couple of changes to maintain rails 2.0 compatibility
 * Setup a demand based spawner (Still somewhat beta but fully functional)
 ** Single daemon dispatcher process forks off each job to its own process to run independently
-** User set max number of concurrently running jobs 
+** User set max number of concurrently running jobs
+
+h3. "ezpub":http://github.com/ezpub/delayed_job
+* Restrict workers to specific job types
