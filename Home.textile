@@ -105,3 +105,5 @@ end
 <b>A:</b> If you create a job class such as "class PersonJob < Struct.new(id)" then PersonJob does not have access to the Rails Logger. You can access the Delayed Job logger with "Delayed::Worker.logger.debug()"
 
 <b>Q:</b> Does delayed_job work with Rails 3.0?
+
+<b>Q:</b> Does delayed_job work with mongoID and Rails 3?
