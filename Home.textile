@@ -87,4 +87,4 @@ end
 
 <b>Q:</b> Does each worker process run it's own rails instance?  Can you configure how often it polls the database?
 
-<b>Q:</b> Can you show an example of how to save a job's progress, and then resume it part way through (I'm thinking for a newsletter here)?
+<b>Q:</b> Can you show an example of how to save a job's progress, so that it can resume from a failure in the middle and not duplicate work (I'm thinking for a newsletter here)?
