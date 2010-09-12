@@ -31,3 +31,7 @@ h3. eric
 h3. obvio171
  * Keep successfully finished jobs around, store creation/start/end timestamps
  * Munin plugins (in /contrib) for graphing queue size and average job run time
+
+h3. tpinto
+ * server_id column - jobs with this attribute specified should be handled only by workers on the specified machine. we use the hostname. (based on previous work from sbfaulkner)
+ * more rake tasks (run specific job, lock, unlock)
