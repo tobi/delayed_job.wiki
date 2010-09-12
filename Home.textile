@@ -47,4 +47,62 @@ end
 
 <b>Q:</b> Why do I get an error talking about Struct::Group if I use Group.find within a perform method?
 
-<b>A:</b> There's a strange edge-case with Ruby/Rails where Struct::Group already exists, so calling Group.anything from within a class that inherits from Struct will have strange results. You can "workaround this issue":http://almosteffortless.com/2008/11/15/on-the-existence-of-structgroup-in-rails/ by prefixing calls to Group with two colons. For example, ::Group.find would work as expected. 
+<b>A:</b> There's a strange edge-case with Ruby/Rails where Struct::Group already exists, so calling Group.anything from within a class that inherits from Struct will have strange results. You can "workaround this issue":http://almosteffortless.com/2008/11/15/on-the-existence-of-structgroup-in-rails/ by prefixing calls to Group with two colons. For example, ::Group.find would work as expected.
+
+<b>Q:</b> Why am I getting a NoMethodError error that looks like this:
+
+<pre><code>NoMethodError (undefined method `second' for #<Array:0x5588d10>):
+    /vendor/plugins/delayed_job/lib/delayed/job.rb:87:in `enqueue'</code></pre>
+
+<b>A:</b> The plugin is incompatible with Rails versions less than 2.2 since "this commit":http://github.com/tobi/delayed_job/commit/89c3a0b in delayed_job, which relies on "this commit":http://github.com/rails/rails/commit/22af62/ in Rails. You can upgrade to Rails 2.2, or add a core extension to Array yourself like so:
+
+<pre><code># config/environment.rb
+require 'lib/core_ext'
+
+# lib/core_ext.rb
+class Array
+  def from(position)
+    self[position..-1]
+  end
+
+  def to(position)
+    self[0..position]
+  end
+
+  def second
+    self[1]
+  end
+
+  def third
+    self[2]
+  end
+
+  def fourth
+    self[3]
+  end
+
+  def fifth
+    self[4]
+  end
+
+  def sixth
+    self[5]
+  end
+
+  def seventh
+    self[6]
+  end
+
+  def eighth
+    self[7]
+  end
+
+  def ninth
+    self[8]
+  end
+
+  def tenth
+    self[9]
+  end
+end
+</code></pre>
