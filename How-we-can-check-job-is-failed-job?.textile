@@ -1,0 +1,1 @@
+I want to check which job got failed. how can i get details of failed job 
