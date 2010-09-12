@@ -46,3 +46,4 @@ h3. dburkes
 
 h3. jsuchal
 * optimized fetching of jobs in huge queues. (added indexing)
+* Warning: Priority is reversed, so lower priority jobs will run first.
