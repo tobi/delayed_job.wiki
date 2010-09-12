@@ -79,7 +79,7 @@ class Array
 end
 </code></pre>
 
-<b>Q:</b>HEY, what can I do to prevent duplicate jobs from being queued up?  Shouldn't there be a check to see if the handler is the same for a job?
+<b>Q:</b>  What can I do to prevent duplicate jobs from being queued up?  Shouldn't there be a check to see if the handler is the same for a job?
 
 <b>Q:</b> Is DJ designed to work exclusively with rails?
 
