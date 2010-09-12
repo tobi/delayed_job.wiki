@@ -25,11 +25,10 @@ Here's an example that would set the job to run 5 minutes from now. The "0" is t
 <b>A:</b> Here's how I configured the plugin. I also wanted to change the number of max attempts, etc:
 
 <pre><code>  # config/initializers/delayed_job_config.rb
-
-  Delayed::Worker.destroy_failed_jobs = false
+  Delayed::Job.destroy_failed_jobs = false
   silence_warnings do
-    Delayed::Worker.max_attempts = 3
-    Delayed::Worker.max_run_time = 5.minutes
+    Delayed::Job.const_set("MAX_ATTEMPTS", 3)
+    Delayed::Job.const_set("MAX_RUN_TIME", 5.minutes)
   end
 </code></pre>
 
