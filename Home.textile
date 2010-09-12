@@ -80,3 +80,5 @@ end
 </code></pre>
 
 <b>Q:</b> Is DJ designed to work exclusively with rails?
+
+<b>Q:</b> I'm currently using a daemon to run a task every 30 seconds. Is DJ a good replacement for this?
