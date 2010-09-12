@@ -1,0 +1,25 @@
+h3. collectiveidea
+
+  * script/delayed_job / Delayed::Command
+  * cap tasks
+  * jewler
+  * fixed locking to not allow 2nd worker to lock a failed & rescheduled job
+  * add timeout to job processing
+  * always return jobs in priority order (no sort_by { rand })
+  * fix handle_asynchronous to correctly handle punctuated method names
+  * send_at method
+
+h3. tricycle
+
+  * signal handler chaining
+
+h3. weplay
+
+  * send_after method (basically same as send_at)
+  * script/enqueue_job
+  * job_errors in separate table (Job.has_many :errors)
+  * wrapped updates in transactions
+
+h3. technoweenie
+
+  * Delayed::Worker model, which tracks each job worker process in the DB
