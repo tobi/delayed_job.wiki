@@ -94,8 +94,9 @@ end
 
 <b>Q:</b> Does each worker process run it's own rails instance?  Can you configure how often it polls the database?
 Yes each runs it's own rails instance.
-You can change how often it configures the db with this in an initializer.
-<pre><code>Delayed::Worker.const_set("SLEEP", 1)</code></pre>
+You can change how often it polls the db with this in your initializer.
+<pre><code>Delayed::Worker.const_set("SLEEP", 30)</code></pre>
+This would poll every 30 seconds instead of every 5 which is the default.
 
 <b>Q:</b> Can you show an example of how to save a job's progress, so that it can resume from a failure in the middle and not duplicate work (I'm thinking for a newsletter here)?
 
