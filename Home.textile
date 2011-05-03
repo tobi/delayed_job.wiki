@@ -1,5 +1,7 @@
 h3. FAQ
 
+<b>Q:</b> If I create a job to destroy an entry in 5 hours and the entry was destroyed before, what should happen?
+
 <b>Q:</b> How do I set the priority of a job?
 
 <b>A:</b> Jobs with a higher priority number will be run before other jobs. Normally, jobs are given a priority of 0. Here's an example where we set the priority to "1", which means it will run before any other jobs in the queue with a lower priority number:
