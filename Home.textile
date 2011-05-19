@@ -110,6 +110,8 @@ This would poll every 30 seconds instead of every 5 which is the default.
 
 <b>A:</b> If you create a job class such as "class PersonJob < Struct.new(id)" then PersonJob does not have access to the Rails Logger. You can access the Delayed Job logger with "Delayed::Worker.logger.debug()"
 
+<b>Q:</b> Where does "Delayed::Worker.logger.debug()" go in the code?  Could you say a little more on how to use this?
+
 <b>Q:</b> Does delayed_job work with Rails 3.0?
 
 <b>Q:</b> What version of delayed_job work with mongoID and Rails 3? (3 sep 2010)
