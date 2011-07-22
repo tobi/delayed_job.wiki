@@ -1,5 +1,9 @@
 h3. FAQ
 
+<b>Q:</b> Am I in the right place?
+
+<b>A:</b> If you're using the <code>delayed_job</code> gem from rubygems.org then probably not, take a look at <a href="https://github.com/collectiveidea/delayed_job">github.com/collectiveidea/delayed_job</a> instead.
+
 <b>Q:</b> If I create a job to destroy an entry in 5 hours and the entry was destroyed before, what should happen?
 
 <b>Q:</b> How do I set the priority of a job?
