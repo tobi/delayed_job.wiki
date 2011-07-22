@@ -12,6 +12,8 @@ h3. FAQ
 
 <pre><code>Delayed::Job.enqueue(NewsletterJob.new('text', User.find(:all).collect(&:email)), 1)</code></pre>
 
+N.B. This is not true at least for the <a href="https://github.com/collectiveidea/delayed_job">collectiveidea fork</a>; jobs with lower-valued priorities will run <em>before</em> those with a higher value.
+
 <b>Q:</b> How do I set a job to start at a later (or specific time)?
 
 <b>A:</b> One way is using send_at:
