@@ -121,3 +121,5 @@ This would poll every 30 seconds instead of every 5 which is the default.
 <b>Q:</b> Does delayed_job work with Rails 3.0?
 
 <b>Q:</b> What version of delayed_job work with mongoID and Rails 3? (3 sep 2010)
+
+<b>Q:</b> Is it possible to have multiple queues? I want emails to be handled from one queue, and object manipulations to be handled from another. Each queue would have its own worker.
