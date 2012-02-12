@@ -4,7 +4,7 @@ h3. FAQ
 
 <b>A:</b> If you're using the <code>delayed_job</code> gem from rubygems.org then probably not, take a look at <a href="https://github.com/collectiveidea/delayed_job">github.com/collectiveidea/delayed_job</a> instead.
 
-<b>Q:</b> How is this delayed_job different?
+<b>Q:</b> How is this delayed_job different from <a href="https://github.com/collectiveidea/delayed_job">collectiveidea/delayed_job</a>?
 
 <b>A:</b>
 
