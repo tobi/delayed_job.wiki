@@ -2,11 +2,11 @@ h3. FAQ
 
 <b>Q:</b> Am I in the right place?
 
-<b>A:</b> If you're using the <code>delayed_job</code> gem from rubygems.org then probably not, take a look at <a href="https://github.com/collectiveidea/delayed_job">github.com/collectiveidea/delayed_job</a> instead.
+<b>A:</b> If you're using the <code>delayed_job</code> gem from rubygems.org then probably not, take a look at <a href="https://github.com/collectiveidea/delayed_job">*http://github.com/collectiveidea/delayed_job*</a> instead.
 
-<b>Q:</b> How is this delayed_job different from <a href="https://github.com/collectiveidea/delayed_job">collectiveidea/delayed_job</a>?
+<b>Q:</b> If I search delayed_job on the internet, I get two hits. One for this and the other to collectiveidea/delayed_job. Which one should I use?
 
-<b>A:</b>
+<b>A:</b> The version at collectiveidea/jelayed_job is what is currently actively maintained. Use it. 
 
 <b>Q:</b> If I create a job to destroy an entry in 5 hours and the entry was destroyed before, what should happen?
 
