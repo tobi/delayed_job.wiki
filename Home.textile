@@ -6,7 +6,7 @@ h3. FAQ
 
 <b>Q:</b> If I search delayed_job on the internet, I get two hits. One for this and the other to collectiveidea/delayed_job. Which one should I use?
 
-<b>A:</b> The version at collectiveidea/jelayed_job is what is currently actively maintained. Use it. 
+<b>A:</b> The version at collectiveidea/delayed_job is what is currently actively maintained. Use it. 
 
 <b>Q:</b> If I create a job to destroy an entry in 5 hours and the entry was destroyed before, what should happen?
 
